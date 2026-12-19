@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://arshdeeprooprai.online">Portfolio</a> ·
+  <a href="https://arshdeeprooprai.vercel.app">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/arshdeeprooprai/">LinkedIn</a> ·
   <a href="https://leetcode.com/u/arshdeeprooprai/">LeetCode</a> ·
   <a href="mailto:arshdeeprooprai@gmail.com">Email</a>
@@ -38,7 +38,7 @@ I enjoy working on problems involving API design, authentication, asynchronous p
 
 ## Find me elsewhere
 
-- Portfolio: https://arshdeeprooprai.online
+- Portfolio: https://arshdeeprooprai.vercel.app
 - LinkedIn: https://www.linkedin.com/in/arshdeeprooprai/
 - LeetCode: https://leetcode.com/u/arshdeeprooprai/
 - Email: arshdeeprooprai@gmail.com
