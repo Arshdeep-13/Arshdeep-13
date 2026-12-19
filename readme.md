@@ -1,44 +1,59 @@
 # Arshdeep Rooprai
 
-<p align="center">
-  <strong>Software Engineer · Backend Engineering · Cloud Infrastructure</strong>
-</p>
+**Software Engineer · Backend & Platform Engineering**
 
-<p align="center">
+I build backend services, APIs, and cloud-deployed applications, with a focus on reliability, authentication, asynchronous workflows, and clean system design.
+
+<p>
   <a href="https://arshdeeprooprai.vercel.app">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/arshdeeprooprai/">LinkedIn</a> ·
   <a href="https://leetcode.com/u/arshdeeprooprai/">LeetCode</a> ·
   <a href="mailto:arshdeeprooprai@gmail.com">Email</a>
 </p>
 
-I'm a Software Engineer at **Credit Saison India**, focused on building backend services, APIs, integrations, and cloud-based applications.
+---
 
-I enjoy working on problems involving API design, authentication, asynchronous processing, data modelling, and deployment automation.
+## About
 
-## What I'm working on
+I'm a **Software Engineer at Credit Saison India**, working on backend engineering and product integrations. I enjoy taking problems from API and data-model design through implementation, deployment, and operational considerations.
 
-- **Backend engineering:** Go, Java (Spring Boot), Python (FastAPI), TypeScript, and Node.js.
-- **Cloud & delivery:** AWS, Docker, ECS/Fargate, RDS, ECR, CloudFormation, and CI/CD.
-- **Data:** PostgreSQL and MongoDB.
-- **Current side project — HookRelay:** Building a multi-tenant webhook delivery platform with a Go API and worker, PostgreSQL, a Next.js dashboard, and AWS infrastructure.
+My current engineering interests include Go-based services, distributed workflows, secure multi-tenant systems, and AWS infrastructure.
 
-## Selected work
+## What I'm building
 
-- **[TaskBounty](https://github.com/Arshdeep-13/TaskBounty)** — Collaborative Solana/Web3 task and bounty platform. The project earned **3rd place at the HackIndia 2024 National Finals**.
+**HookRelay** — an independent project exploring a multi-tenant webhook delivery platform. The system is being built around a Go API and worker, PostgreSQL, a Next.js dashboard, and AWS infrastructure, with an emphasis on tenant-scoped authentication and asynchronous processing.
 
-## Tech I work with
+## Selected projects
 
-**Languages:** Go · Java · Python · TypeScript · JavaScript
+### [TaskBounty](https://github.com/Arshdeep-13/TaskBounty)
+A team-built Solana/Web3 task and bounty platform, developed during HackIndia 2024. The project secured **3rd place at the National Finals**.
 
-**Backend:** Gin · Spring Boot · FastAPI · Node.js · Express
+**Technologies:** Next.js · TypeScript · Node.js · Express · PostgreSQL · Solana
 
-**Cloud & DevOps:** AWS · Docker · ECS · ECR · RDS · ALB · CloudFormation · CodePipeline
+### [UPrep](https://github.com/Arshdeep-13/Uprep)
+An interview-preparation platform for university students, with an interview-experience repository, practice questions, secure OTP authentication, and an admin panel for managing shared experiences.
 
-**Databases:** PostgreSQL · MongoDB
+**Technologies:** React · Vite · Node.js · Express · MongoDB
 
-## Find me elsewhere
+## Technical toolkit
 
-- Portfolio: https://arshdeeprooprai.vercel.app
-- LinkedIn: https://www.linkedin.com/in/arshdeeprooprai/
-- LeetCode: https://leetcode.com/u/arshdeeprooprai/
-- Email: arshdeeprooprai@gmail.com
+| Area | Technologies |
+| --- | --- |
+| Languages | Go · Java · Python · TypeScript · JavaScript |
+| Backend | Gin · Spring Boot · FastAPI · Node.js · Express |
+| Databases | PostgreSQL · MongoDB |
+| Cloud & delivery | AWS · Docker · ECS/Fargate · ECR · RDS · CloudFormation · CodePipeline |
+| Frontend | React · Next.js |
+
+## Recognition
+
+- **3rd place — HackIndia 2024 National Finals** (Web3 track).
+- **Google Cloud Facilitator** — 2022.
+
+## Connect
+
+- **Portfolio:** https://arshdeeprooprai.vercel.app
+- **LinkedIn:** https://www.linkedin.com/in/arshdeeprooprai/
+- **GitHub:** https://github.com/Arshdeep-13
+- **LeetCode:** https://leetcode.com/u/arshdeeprooprai/
+- **Email:** arshdeeprooprai@gmail.com
